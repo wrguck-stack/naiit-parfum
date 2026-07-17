@@ -1,9 +1,9 @@
 export const assets = {
-  city: '/assets/naiit/hero-dubai-night-rain.png.png',
-  bottle: '/assets/naiit/bottle-signature.png.png',
-  stone: '/assets/naiit/hero-volcanic-stone.png.png',
-  packaging: '/assets/naiit/packaging-luxury-box.png.png',
-  concepts: '/assets/naiit/bottle-concepts.png.png',
+  city: '/assets/naiit/hero-dubai-night-rain.png',
+  bottle: '/assets/naiit/bottle-signature.png',
+  stone: '/assets/naiit/hero-volcanic-stone.png',
+  packaging: '/assets/naiit/packaging-luxury-box.png',
+  concepts: '/assets/naiit/bottle-concepts.png',
 }
 
 export const navigation = [
